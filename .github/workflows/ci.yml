@@ -1,0 +1,78 @@
+name: Build C++20 Engine, Verify 33 DRUP+LRAT Proofs, Zero-Float SOS & Lean 4.35.0
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpp20-and-zero-float-verify:
+    name: Stage 1 - Portable C++20 Build, ctest, Tamper Tests & Full 33-DRUP Replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install CMake, G++, OpenMP & XZ utilities
+        run: sudo apt-get update && sudo apt-get install -y cmake g++ libomp-dev xz-utils
+      - name: Static Lean lint & path-leak scan
+        run: |
+          python - << 'EOF'
+          import pathlib, re
+          leak_pat = re.compile(r"[A-Za-z]:[\\/]Users[\\/][A-Za-z0-9._-]+|/(?:Users|home|root|mnt)/[A-Za-z0-9._-]+/|file:[/]{3}", re.I)
+          for p in pathlib.Path(".").rglob("*"):
+              if not p.is_file() or ".git" in p.parts or ".lake" in p.parts or "build" in p.parts:
+                  continue
+              if p.suffix in {".py", ".md", ".lean", ".yml", ".yaml", ".toml", ".cff", ".json", ".txt", ".svg", ".cpp", ".hpp", ".sh"}:
+                  assert not leak_pat.search(p.read_text(encoding="utf-8", errors="replace")), f"Leak in {p}"
+          print("Path-leak scan PASS.")
+          EOF
+          python -B lean/audit_lean_axioms.py --static-only
+      - name: Configure & Build Portable C++20 Library, CLI & Unit Tests
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DACCEL_NATIVE_ARCH=OFF
+          cmake --build build -j4
+      - name: Run 16/16 C++20 Pillar & Tamper-Rejection Tests (ctest)
+        run: ctest --test-dir build --output-on-failure -V
+      - name: Run Python Unit, SHA-256 Manifest & 1-Byte Tamper Suite
+        run: python -B -m unittest discover -s tests -v
+      - name: Run Full Master Zero-Float Verifier (33/33 DRUP+LRAT + 1.63M Potts + K=810k SOS)
+        run: python -B verify_all.py --skip-lean
+
+  windows-lf-manifest-check:
+    name: Stage 2 - Windows Cross-Platform LF SHA-256 & Zero-Float Tamper Suite
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify SHA-256 manifest LF integrity and zero-float tamper tests on Windows
+        run: python -B -m unittest discover -s tests -v
+
+  lean4-pure-kernel-audit:
+    name: Stage 3 - Lean 4.35.0 Init-Only Build & Dynamic Lean.collectAxioms Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install elan (Lean 4.35.0)
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build RamseyAccelProofs & run dynamic Lean.collectAxioms audit
+        run: |
+          cd lean && lake build RamseyAccelProofs
+          python -B audit_lean_axioms.py

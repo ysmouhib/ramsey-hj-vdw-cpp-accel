@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "ramsey-hj-vdw-cpp-accel: C++20/SIMD/DRUP-LRAT Acceleration Engine, Exact Inert-Prime Quadratic vdW Laws, Pure-Square Chromatic SOS, and Lean 4 Divisibility-Jump Lifts"
+message: "If you use the C++20 acceleration library, DRUP/LRAT proofs, zero-float SOS certificates, or Lean 4 theorems from this repository, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/ramsey-hj-vdw-cpp-accel"
+url: "https://github.com/ysmouhib/ramsey-hj-vdw-cpp-accel"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+keywords:
+  - Ramsey theory
+  - polynomial van der Waerden theorem
+  - Gallai-Witt theorem
+  - Kelley-Meka configurations
+  - DRUP and LRAT SAT proofs
+  - Fejer-Riesz sum of squares
+  - C++20 SIMD acceleration
+  - Lean 4
+abstract: >-
+  High-throughput C++20/OpenMP/SIMD/CUDA-PTX/DRUP-to-LRAT acceleration engine, zero-float
+  Python 3.10+ stdlib verifier, and Init-only Lean 4.35.0 formalization (RamseyAccelProofs:
+  33 theorems, zero Mathlib, zero sorry, zero native_decide) establishing: (1) the exact
+  11-discriminant inert-prime quantization table for W_{a^2 + c b^2}(4, 2) across c in
+  {1,2,3,5,6,7,8,10,11,13,14}; (2) explicit pure-square chromatic thresholds W_{n^2}(2, 6..9)
+  <= 61,399 .. 30,603,134 (proving chi(G(Z, {n^2})) >= 10 and R_{n^2}(2) in [170, 61,399])
+  and shifted-square W_{n^2-1}(2, 9) <= 131,828,201 via degree-810,000 zero-float Kronecker
+  Fejer-Riesz SOS; (3) 1.63M-coloring (3, 3) Potts super-kernel bounds W_{a^2+3b^2}(3, 3) in
+  [88, 2,650,970] and analytic SOS W_{a^2+2b^2}(3, 3) <= 83,912; (4) exact closures ExtPar5_{P-1}(2) = 23
+  and W_D(2, 5) in {14, 21, 26, 26}; (5) composite ramified-inert and quotient-torus lower
+  bounds G_2^{n^2}(2) >= 1,682 and R_{a^2+c b^2}(3) >= 101; and (6) complete 8-SAT / 17-UNSAT
+  DRUP+LRAT classification of cyclic (5, 2) primes up to p = 103.

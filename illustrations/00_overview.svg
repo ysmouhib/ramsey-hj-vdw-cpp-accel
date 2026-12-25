@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" role="img" aria-label="C++20 Ramsey, Hales-Jewett and Polynomial van der Waerden Acceleration Overview">
+  <rect x="0" y="0" width="1120" height="400" fill="#0f172a" rx="14"/>
+  <text x="560" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" text-anchor="middle">C++20 / SIMD / CUDA-PTX / DRUP-LRAT Engine &amp; Polynomial Ramsey / vdW Breakthroughs</text>
+  <text x="560" y="68" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14" text-anchor="middle">33 Mandatory DRUP+LRAT UNSAT Proofs + Zero-Float Kronecker Fejer-Riesz SOS + 33 Init-Only Lean 4.35.0 Theorems</text>
+
+  <rect x="30" y="96" width="250" height="270" fill="#1e293b" stroke="#38bdf8" stroke-width="2" rx="10"/>
+  <text x="155" y="126" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">1. Exact DRUP+LRAT Laws</text>
+  <text x="155" y="154" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">11-Discr W_{a^2+cb^2}(4,2)</text>
+  <text x="155" y="176" fill="#e2e8f0" font-family="monospace" font-size="12" text-anchor="middle">{365,151,365,82,110,152,153}</text>
+  <text x="155" y="206" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">ExtPar5_{P-1}(2) = 23</text>
+  <text x="155" y="230" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_D(2,5) = 14, 21, 26, 26</text>
+  <text x="155" y="256" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">Cyclic(5,2): 17/17 UNSAT</text>
+  <text x="155" y="284" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">Revivals p in {19,29,31,37}</text>
+  <text x="155" y="340" fill="#38bdf8" font-family="monospace" font-size="11" text-anchor="middle">Flat2WLVerifier DRUP-&gt;LRAT</text>
+
+  <rect x="300" y="96" width="250" height="270" fill="#1e293b" stroke="#34d399" stroke-width="2" rx="10"/>
+  <text x="425" y="126" fill="#34d399" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">2. Pure-Square Chromatic SOS</text>
+  <text x="425" y="154" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">chi(G(Z, {n^2})) &gt;= 10</text>
+  <text x="425" y="176" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">R_{n^2}(2) in [170, 61399]</text>
+  <text x="425" y="206" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{n^2}(2,6) &lt;= 61,399</text>
+  <text x="425" y="230" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{n^2}(2,7) &lt;= 367,916</text>
+  <text x="425" y="254" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{n^2}(2,8) &lt;= 3,881,904</text>
+  <text x="425" y="278" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{n^2}(2,9) &lt;= 30,603,134</text>
+  <text x="425" y="340" fill="#34d399" font-family="monospace" font-size="11" text-anchor="middle">K = 810,000 Kronecker SOS</text>
+
+  <rect x="570" y="96" width="250" height="270" fill="#1e293b" stroke="#f59e0b" stroke-width="2" rx="10"/>
+  <text x="695" y="126" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">3. Potts (3,3) Super-Kernels</text>
+  <text x="695" y="154" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">1,630,416 Colorings Checked</text>
+  <text x="695" y="176" fill="#e2e8f0" font-family="monospace" font-size="12" text-anchor="middle">N=21 Kernel + HiGHS ColGen</text>
+  <text x="695" y="206" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{a^2+3b^2}(3,3) &lt;= 2,650,970</text>
+  <text x="695" y="230" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{a^2+2b^2} SOS &lt;= 83,912</text>
+  <text x="695" y="254" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">LB: W_{a^2+b^2}(3,3) &gt;= 182</text>
+  <text x="695" y="284" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">LB: W_{a^2+3b^2}(3,3) &gt;= 88</text>
+  <text x="695" y="340" fill="#f59e0b" font-family="monospace" font-size="11" text-anchor="middle">W_{n^2-1}(2,9) &lt;= 131.83M</text>
+
+  <rect x="840" y="96" width="250" height="270" fill="#1e293b" stroke="#c084fc" stroke-width="2" rx="10"/>
+  <text x="965" y="126" fill="#c084fc" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">4.Lean 4 Divisibility Jumps</text>
+  <text x="965" y="154" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">G_2^{n^2}(2) &gt;= 1,682 (64.7x)</text>
+  <text x="965" y="176" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">R_{a^2+cb^2}(3) &gt;= 101 (inf)</text>
+  <text x="965" y="206" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">R_{n^2}(2), C_{n^2}(2) &gt;= 170</text>
+  <text x="965" y="230" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">R_{n^2}(3) &gt;= 290, W(4,2) &gt;= 868</text>
+  <text x="965" y="254" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">W_{a^2+2b^2}(5,2) &gt;= 5,477</text>
+  <text x="965" y="284" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">33 Init-only Lean 4.35.0 thms</text>
+  <text x="965" y="340" fill="#c084fc" font-family="monospace" font-size="11" text-anchor="middle">RamseyAccelProofs (0 sorry)</text>
+</svg>

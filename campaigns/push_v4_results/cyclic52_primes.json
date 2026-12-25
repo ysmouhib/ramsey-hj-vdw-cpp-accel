@@ -1,0 +1,32 @@
+{
+  "primes": [
+    {"p":5,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,0,0,0,0]},
+    {"p":7,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,1,1,1,0,0,0]},
+    {"p":11,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,1,1,1,0,1,1,0,0,0,0]},
+    {"p":13,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,0,1,0,0,0,0,1,1,0,1,1,1]},
+    {"p":17,"status":"UNSAT","drup_steps":310,"lrat_steps":305,"witness":[]},
+    {"p":19,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,0,0,1,0,0,1,1,0,0,0,0,1,0,1,0,1,1,1]},
+    {"p":23,"status":"UNSAT","drup_steps":701,"lrat_steps":689,"witness":[]},
+    {"p":29,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,0,0,1,1,1,0,0,1,1,1,1,0,1,0,0,0,1,0,0,1,0,0,0,1,0,1,1,1]},
+    {"p":31,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,0,0,0,1,0,1,0,1,1,1,0,0,0,0,1,0,0,1,0,0,0,1,1,0,1,1,0,1,1,1]},
+    {"p":37,"status":"SAT","drup_steps":0,"lrat_steps":0,"witness":[1,0,1,1,1,0,0,0,0,1,0,1,1,0,0,1,0,1,0,1,0,0,1,1,0,1,0,0,0,0,1,1,1,0,1,1,1]},
+    {"p":41,"status":"UNSAT","drup_steps":6252,"lrat_steps":5790,"witness":[]},
+    {"p":43,"status":"UNSAT","drup_steps":8018,"lrat_steps":7501,"witness":[]},
+    {"p":47,"status":"UNSAT","drup_steps":9668,"lrat_steps":8876,"witness":[]},
+    {"p":53,"status":"UNSAT","drup_steps":18959,"lrat_steps":17463,"witness":[]},
+    {"p":59,"status":"UNSAT","drup_steps":34182,"lrat_steps":30309,"witness":[]},
+    {"p":61,"status":"UNSAT","drup_steps":31770,"lrat_steps":28414,"witness":[]},
+    {"p":67,"status":"UNSAT","drup_steps":61177,"lrat_steps":53694,"witness":[]},
+    {"p":71,"status":"UNSAT","drup_steps":77941,"lrat_steps":68591,"witness":[]},
+    {"p":73,"status":"UNSAT","drup_steps":90930,"lrat_steps":79058,"witness":[]},
+    {"p":79,"status":"UNSAT","drup_steps":144333,"lrat_steps":125900,"witness":[]},
+    {"p":83,"status":"UNSAT","drup_steps":191527,"lrat_steps":155678,"witness":[]},
+    {"p":89,"status":"UNSAT","drup_steps":227236,"lrat_steps":187933,"witness":[]},
+    {"p":97,"status":"UNSAT","drup_steps":468056,"lrat_steps":353843,"witness":[]},
+    {"p":101,"status":"UNSAT","drup_steps":461092,"lrat_steps":371308,"witness":[]},
+    {"p":103,"status":"UNSAT","drup_steps":383830,"lrat_steps":326095,"witness":[]},
+    {"p":107,"status":"UNKNOWN","drup_steps":0,"lrat_steps":0,"witness":[]},
+    {"p":109,"status":"UNKNOWN","drup_steps":0,"lrat_steps":0,"witness":[]},
+    {"p":113,"status":"UNKNOWN","drup_steps":0,"lrat_steps":0,"witness":[]}
+  ]
+}

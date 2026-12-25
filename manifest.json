@@ -1,7 +1,7 @@
 {
   "schema": "ramsey-hj-vdw-cpp-accel-manifest-v1",
   "file_count": 145,
-  "total_bytes": 72816152,
+  "total_bytes": 72816186,
   "files": [
     {
       "path": ".gitattributes",
@@ -595,13 +595,13 @@
     },
     {
       "path": "docs/BLUEPRINT.md",
-      "bytes": 3087,
-      "sha256": "a60ea4ceb3b3534e49581134c8b7d43ab391b83f64eaa07fb519c236b6956ad5"
+      "bytes": 3093,
+      "sha256": "1199bea915d9e0d76e9f71e45b31acc76d728cd59269b7d061ede28a9fcfb6ce"
     },
     {
       "path": "docs/MILESTONES.md",
-      "bytes": 1586,
-      "sha256": "970f42488f4de1def4b3a319c5ed9a0aabd9a1e9277b07306ccaecc2d210290a"
+      "bytes": 1614,
+      "sha256": "d0a0c901aa7f5071325e549b4a7864a36a1f0012ed0d76964cbef7d59ac3bfa2"
     },
     {
       "path": "illustrations/00_overview.svg",

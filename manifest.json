@@ -1,7 +1,7 @@
 {
   "schema": "ramsey-hj-vdw-cpp-accel-manifest-v1",
   "file_count": 145,
-  "total_bytes": 72815938,
+  "total_bytes": 72816000,
   "files": [
     {
       "path": ".gitattributes",
@@ -21,7 +21,7 @@
     {
       "path": ".zenodo.json",
       "bytes": 2675,
-      "sha256": "04317e8d5e2fa924dd8311efa4ea71827d97c83b56967cd0e7038ceb98eadd85"
+      "sha256": "9a64fa7bc645dc98b01ca76ff19839f28b3aa5fb65fbec74051b723593a7d397"
     },
     {
       "path": "apps/accel_cli.cpp",
@@ -586,7 +586,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 2018,
-      "sha256": "82a99d35f50a75381a966fc7cf809abcd5f5557a4cc6ddaf838366cb7d376077"
+      "sha256": "08d99bd860462edf0d337da593bd8211212fcb4c14b4ad5fc64828cf606c3f84"
     },
     {
       "path": "CMakeLists.txt",
@@ -675,8 +675,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10133,
-      "sha256": "4ab0c606c7cbadcea7f34132e36f3b3f6ff1247211a4350b2ebee2ccf1f8f90c"
+      "bytes": 10195,
+      "sha256": "ba885986e289ddafe54a482f86079ac81bac634d5c7b9a295e697302e4a5ec55"
     },
     {
       "path": "scripts/build_and_test_wsl.sh",

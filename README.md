@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/ysmouhib/ramsey-hj-vdw-cpp-accel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ysmouhib/ramsey-hj-vdw-cpp-accel/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20(Init--only)-blue.svg)](./lean)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25621251-007ec6.svg)](https://doi.org/10.5281/zenodo.25621251)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 High-throughput **C++20 / OpenMP / SIMD / CUDA-PTX / DRUP-to-LRAT** acceleration library paired with a **100% zero-float Python 3.10+ stdlib verifier** (`0` float literals, `0` `/`, `0` `float()`) and an **`Init`-only Lean 4.35.0 formalization** (`RamseyAccelProofs`: `0` Mathlib dependencies, `0 sorry`, `0 native_decide`, `0` custom axioms) establishing new exact thresholds, explicit chromatic upper bounds, and divisibility-jump lower bounds across polynomial van der Waerden, Gallai–Witt, and Kelley–Meka exterior Ramsey numbers.

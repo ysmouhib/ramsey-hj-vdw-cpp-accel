@@ -1,7 +1,7 @@
 {
   "schema": "ramsey-hj-vdw-cpp-accel-manifest-v1",
   "file_count": 145,
-  "total_bytes": 72816000,
+  "total_bytes": 72816152,
   "files": [
     {
       "path": ".gitattributes",
@@ -585,8 +585,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 2018,
-      "sha256": "08d99bd860462edf0d337da593bd8211212fcb4c14b4ad5fc64828cf606c3f84"
+      "bytes": 2049,
+      "sha256": "564fda8c2ad58d72d63f048446cdc1f13587bc87cc7b23b1146d45434ae94744"
     },
     {
       "path": "CMakeLists.txt",
@@ -675,8 +675,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10195,
-      "sha256": "ba885986e289ddafe54a482f86079ac81bac634d5c7b9a295e697302e4a5ec55"
+      "bytes": 10316,
+      "sha256": "b4ba66ba8f160ef408b217aad702072220f3cbc944981019cab772b3fdef03c4"
     },
     {
       "path": "scripts/build_and_test_wsl.sh",

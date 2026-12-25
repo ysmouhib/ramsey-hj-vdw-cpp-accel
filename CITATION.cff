@@ -10,6 +10,7 @@ authors:
 repository-code: "https://github.com/ysmouhib/ramsey-hj-vdw-cpp-accel"
 url: "https://github.com/ysmouhib/ramsey-hj-vdw-cpp-accel"
 version: "1.0.1"
+doi: "10.5281/zenodo.25621251"
 date-released: "2026-12-25"
 license: MIT
 keywords:
